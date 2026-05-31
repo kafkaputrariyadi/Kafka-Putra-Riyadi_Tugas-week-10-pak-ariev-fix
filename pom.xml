@@ -16,7 +16,7 @@
     <repository>
         <id>github</id>
         <name>GitHub Packages</name>
-        <url>https://maven.pkg.github.com/kafkaputrariyadi/Tugas week 10 pak ariev fix</url>
+        <url>https://maven.pkg.github.com/kafkaputrariyadi/Tugas-week-10-pak-ariev-fix</url>
     </repository>
 </distributionManagement>
   
